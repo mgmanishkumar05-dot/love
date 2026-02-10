@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Will You Be My Valentine?</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: #ffe6f0;
+      color: #333;
+    }
+    h1 {
+      color: #d6336c;
+    }
+    .buttons {
+      margin-top: 20px;
+    }
+    button {
+      padding: 10px 20px;
+      margin: 10px;
+      font-size: 18px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .yes {
+      background-color: #ff4d6d;
+      color: white;
+    }
+    .no {
+      background-color: #ccc;
+      color: black;
+      position: relative;
+    }
+    .hidden {
+      display: none;
+    }
+    img {
+      margin-top: 20px;
+      max-width: 300px;
+      border-radius: 12px;
+    }
+  </style>
+</head>
+<body>
+  <h1 id="question">Balachandra, will you be my Valentine? 💗</h1>
+  
+  <!-- Add your picture here -->
+  <img src="krithik2.jpg" alt="krithik">
+
+  <div class="buttons">
+    <button class="yes" onclick="sayYes()">YES</button>
+    <button class="no" onmouseover="moveButton()">NO</button>
+  </div>
+
+  <div id="response" class="hidden">
+    <h2>YAY!!! Best decision ever 😘</h2>
+    <p> I know  sometimes I hurt you ,
+Irritate you , over reacted , angry on you , <br>but all this because of I love you more .<br> without you I can't live , 
+without you I can't smile ,<br>
+Without you I can't shine ,<br>
+Without you there is nothing for me .<br> I am always with you .<br>
+You always be with me now and everywere , every time,<br> I know you  don't live me alone ,<br> 
+I Love you more than the world 🌎 .<br> We can live happy and healthy from this day .....  Love you ❤️<br>
+I love you 😘😘😘😘❤️ <br>~ Elakkiya</p>
+    <img src="elakkiya.jpg" alt="elakkiya">
+  </div>
+
+  <script>
+    function sayYes() {
+      document.getElementById("response").classList.remove("hidden");
+    }
+    function moveButton() {
+      const btn = document.querySelector(".no");
+      btn.style.position = "absolute";
+      btn.style.top = Math.random() * window.innerHeight + "px";
+      btn.style.left = Math.random() * window.innerWidth + "px";
+    }
+  </script>
+</body>
+</html>
